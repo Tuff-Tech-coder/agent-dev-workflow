@@ -16,6 +16,10 @@ I am the sole developer of a commercial PC game in Godot 4 (GDScript). I design 
 | Automated tests | about 2,800 passing across 158 suites |
 | Releases | none yet; milestone tags are cut only when I call a build one |
 
+![Merged pull requests, one per batch; names replaced](img/pr-list.jpg)
+
+*Merged pull requests, one per batch. Repository, owner and batch names replaced.*
+
 ## The workflow
 ```
 idea -> design call (ledger) -> build prompt -> agent builds on claude/<batch>
