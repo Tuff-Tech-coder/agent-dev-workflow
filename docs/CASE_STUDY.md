@@ -1,6 +1,6 @@
 # Directing AI coding agents on a commercial game
 
-*A case study in scoped prompts, reviewable branches and checkable output. Project title withheld.*
+*A case study in scoped prompts, reviewable branches and checkable output. Project title withheld. The architecture of the same project has its own case study: [Keeping a fast-growing game codebase correct](ARCHITECTURE_CASE_STUDY.md).*
 
 ## Summary
 I am the sole developer of a commercial PC game in Godot 4 (GDScript). I design each feature and draft a scoped build prompt with the help of chat assistants, and an AI coding agent builds it on its own branch. I review it, play it, and merge it through a pull request. The process is built so that a change is small enough to review, can be rolled back one step at a time, and ships with evidence of what was and was not checked.
@@ -8,7 +8,7 @@ I am the sole developer of a commercial PC game in Godot 4 (GDScript). I design 
 ## By the numbers (as of late October 2026)
 | | |
 |---|---|
-| Commits | 412, 2026-09-21 to 2026-10-30 |
+| Commits | 399 merged to main, 2026-09-21 to 2026-10-30 |
 | Batches (one branch each) | 42 `claude/*` branches; 22 older `codex/*` branches built with Codex |
 | Merged pull requests | 44, 2026-10-07 to 2026-10-27 |
 | Build prompts | 43 completed and archived, 7 queued |
