@@ -5,8 +5,10 @@ A small template for building software with an AI coding agent while keeping a h
 ## Who it's for
 A solo developer, or a small team, directing a coding agent and wanting each change to be reviewable, reversible and documented.
 
-## Case study
-This template comes from a solo commercial game project built with AI coding agents (title withheld): 412 commits, 44 merged pull requests and about 2,800 automated tests, all through this loop. [Read the case study](docs/CASE_STUDY.md).
+## Case studies
+This template comes from a solo commercial game project built with AI coding agents (title withheld). Two case studies cover it:
+- [Directing AI coding agents on a commercial game](docs/CASE_STUDY.md): the workflow this template encodes. As of late October 2026: 399 commits merged to main, 44 merged pull requests and about 2,800 automated tests, all through this loop.
+- [Keeping a fast-growing game codebase correct](docs/ARCHITECTURE_CASE_STUDY.md): the four architectural invariants that kept the game correct through 44 feature batches, and the automated checks that enforce them. As of December 12, 2026.
 
 ## The loop
 ```
